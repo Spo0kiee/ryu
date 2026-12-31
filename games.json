@@ -1,10 +1,10 @@
 {
     "format":  1,
     "launcher":  {
-                     "version":  "1.0.1",
-                     "url":  "https://github.com/Spo0kiee/ryu/releases/download/ryu-1.0.1/Ryu.exe",
-                     "sha256":  "b3da010aca823813d995a0929df7e574cc2e3ae992d1bdf113cf3571e26eb203",
-                     "size":  655360
+                     "version":  "1.0.2",
+                     "url":  "https://github.com/Spo0kiee/ryu/releases/download/ryu-1.0.2/Ryu.exe",
+                     "sha256":  "c5a52808ed7e83e33700628a288ed8d3df18c6fe0d7fa3ea75230421de79ec87",
+                     "size":  663040
                  },
     "games":  [
                   {
