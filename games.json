@@ -1,0 +1,103 @@
+{
+    "format":  1,
+    "launcher":  {
+                     "version":  "1.0.0",
+                     "url":  "",
+                     "sha256":  "",
+                     "size":  0
+                 },
+    "games":  [
+                  {
+                      "id":  "kurose",
+                      "name":  "Kurose",
+                      "tagline":  "December 1998. The last bus has left, and you have the night shift at Kurose to yourself.",
+                      "color":  "#D93A26",
+                      "version":  "0.3.0",
+                      "unpacked":  174089265,
+                      "notes":  [
+                                    "Horror game with sudden loud scares and flickering lights",
+                                    "Best with headphones"
+                                ],
+                      "news":  [
+                                   {
+                                       "version":  "0.3.0",
+                                       "date":  "2026-12-31",
+                                       "items":  [
+                                                     "The story now runs over three nights, with four endings",
+                                                     "Your progress is saved at the start of each night",
+                                                     "New scares on every night, and on the security cameras",
+                                                     "New characters and an old VHS horror look"
+                                                 ]
+                                   }
+                               ],
+                      "parts":  [
+                                    {
+                                        "url":  "https://github.com/Spo0kiee/ryu/releases/download/kurose-0.3.0/kurose-0.3.0.zip.001",
+                                        "sha256":  "8b53bf19e78052224d1d96a28feca89e0610cabcaac4046ee19a64701bce2e5e",
+                                        "size":  9500000
+                                    },
+                                    {
+                                        "url":  "https://github.com/Spo0kiee/ryu/releases/download/kurose-0.3.0/kurose-0.3.0.zip.002",
+                                        "sha256":  "5b1a6923006e98a4ffcedb52edcbd0f8df88bd93eedd1d74bbe61a88b0b91c51",
+                                        "size":  9500000
+                                    },
+                                    {
+                                        "url":  "https://github.com/Spo0kiee/ryu/releases/download/kurose-0.3.0/kurose-0.3.0.zip.003",
+                                        "sha256":  "9fd6b64d162ff388265c22b81e1fd607bf9e7b8510c2779e174bb2f38f3e1b51",
+                                        "size":  9500000
+                                    },
+                                    {
+                                        "url":  "https://github.com/Spo0kiee/ryu/releases/download/kurose-0.3.0/kurose-0.3.0.zip.004",
+                                        "sha256":  "19a6fefe25eb58de8759b8ee280e5fd239f1e05111de12a792c8982e307ae4e6",
+                                        "size":  9500000
+                                    },
+                                    {
+                                        "url":  "https://github.com/Spo0kiee/ryu/releases/download/kurose-0.3.0/kurose-0.3.0.zip.005",
+                                        "sha256":  "c0a6cf4a974968ff5152859a9ea3afb5bc0e0be3cf4f0faafc425106f49bdf2d",
+                                        "size":  9500000
+                                    },
+                                    {
+                                        "url":  "https://github.com/Spo0kiee/ryu/releases/download/kurose-0.3.0/kurose-0.3.0.zip.006",
+                                        "sha256":  "64ab3480687571ea293b2f2cb00824dda4d857bdb9f45c383f62410ab6e8cfbd",
+                                        "size":  9500000
+                                    },
+                                    {
+                                        "url":  "https://github.com/Spo0kiee/ryu/releases/download/kurose-0.3.0/kurose-0.3.0.zip.007",
+                                        "sha256":  "23e8df821e10fd051f9b99d9c288f2f1b37795082d5901f6746262d8935b4e2e",
+                                        "size":  9500000
+                                    },
+                                    {
+                                        "url":  "https://github.com/Spo0kiee/ryu/releases/download/kurose-0.3.0/kurose-0.3.0.zip.008",
+                                        "sha256":  "ee047e431d6dc268f75ea6c1349017eb3344330cdcb720b89b0bc2be6815874d",
+                                        "size":  9500000
+                                    },
+                                    {
+                                        "url":  "https://github.com/Spo0kiee/ryu/releases/download/kurose-0.3.0/kurose-0.3.0.zip.009",
+                                        "sha256":  "d6c34dca9e05db6828a25dff834e643cdf4e29fcfbda7c0f79b9bbaaaa1e079d",
+                                        "size":  7768297
+                                    }
+                                ],
+                      "exe":  "Kurose.exe",
+                      "args":  "--path \"{game}\\Kurose3D\""
+                  },
+                  {
+                      "id":  "redline",
+                      "name":  "Redline Valley",
+                      "tagline":  "25 players drop into an abandoned city with nothing. Find a gun, stay alive.",
+                      "color":  "#D92B22",
+                      "version":  "",
+                      "unpacked":  0,
+                      "notes":  [
+                                    "Battle royale with a focus on gunplay"
+                                ],
+                      "news":  [
+
+                               ],
+                      "parts":  [
+
+                                ],
+                      "exe":  "",
+                      "args":  ""
+                  }
+              ]
+}
