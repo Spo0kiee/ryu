@@ -85,18 +85,39 @@
                       "name":  "Redline Valley",
                       "tagline":  "25 players drop into an abandoned city with nothing. Find a gun, stay alive.",
                       "color":  "#D92B22",
-                      "version":  "",
-                      "unpacked":  0,
+                      "version":  "0.1.0",
+                      "unpacked":  4314471947,
                       "notes":  [
                                     "Battle royale with a focus on gunplay"
                                 ],
                       "news":  [
-
+                                   {
+                                       "version":  "0.1.0",
+                                       "date":  "2027-01-01",
+                                       "items":  [
+                                                     "First test version",
+                                                     "Solo and duos against bots, and a shooting range"
+                                                 ]
+                                   }
                                ],
                       "parts":  [
-
+                                    {
+                                        "url":  "https://github.com/Spo0kiee/ryu/releases/download/redline-0.1.0/redline-0.1.0.zip.001",
+                                        "sha256":  "08545c9c30fe3192c72dbf514a7d3e805792ee92c9a6022165213324ce5b46eb",
+                                        "size":  1992294400
+                                    },
+                                    {
+                                        "url":  "https://github.com/Spo0kiee/ryu/releases/download/redline-0.1.0/redline-0.1.0.zip.002",
+                                        "sha256":  "2aaff8fe430747fce6fc03c1d4a21c1667d36d3fd9b2ff5c2bceb903f2ac241f",
+                                        "size":  1992294400
+                                    },
+                                    {
+                                        "url":  "https://github.com/Spo0kiee/ryu/releases/download/redline-0.1.0/redline-0.1.0.zip.003",
+                                        "sha256":  "dc175b3da13081c81b82158de2f8bfe74dee2534fa8240a823c435091bcd649b",
+                                        "size":  138454843
+                                    }
                                 ],
-                      "exe":  "",
+                      "exe":  "RedlineValley.exe",
                       "args":  ""
                   }
               ]
