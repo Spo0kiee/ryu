@@ -9,4 +9,4 @@ Windows may say it protected your PC, because Ryu is not signed by a company it 
 Games in Ryu:
 
 - **Kurose**: a horror game about a night shift at a petrol station. It has sudden loud scares and flickering lights.
-- **Redline Valley**: coming soon.
+- **Redline Valley**: a battle royale in an abandoned city. First test version, against bots.
